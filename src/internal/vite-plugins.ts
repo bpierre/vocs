@@ -62,7 +62,12 @@ export function deps(): PluginOption {
             'vocs > ts-interface-checker',
             ...(config?.optimizeDeps?.include ?? []),
           ],
-          exclude: ['vocs', '@takumi-rs/core', '@takumi-rs/wasm', ...(config?.optimizeDeps?.exclude ?? [])],
+          exclude: [
+            'vocs',
+            '@takumi-rs/core',
+            '@takumi-rs/wasm',
+            ...(config?.optimizeDeps?.exclude ?? []),
+          ],
         },
         resolve: {
           ...config?.resolve,
